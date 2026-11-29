@@ -1,10 +1,10 @@
 {
   "company": "AFRY",
   "name": "AFRY",
-  "generatedAt": "2026-11-28T13:59:15+00:00",
-  "analysed": 848,
+  "generatedAt": "2026-11-29T14:01:37+00:00",
+  "analysed": 846,
   "aiMentions": 35,
-  "aiShare": 0.0413,
+  "aiShare": 0.0414,
   "avgWords": 465,
   "emptyQualifications": 83,
   "distinctBoilerplate": 197,
@@ -33,6 +33,6 @@
   "bulkDay": {
     "date": "2026-11-11",
     "count": 34,
-    "share": 0.0401
+    "share": 0.0402
   }
 }
