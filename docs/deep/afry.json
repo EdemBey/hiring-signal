@@ -1,21 +1,21 @@
 {
   "company": "AFRY",
   "name": "AFRY",
-  "generatedAt": "2026-12-01T23:37:53+00:00",
+  "generatedAt": "2026-12-03T04:46:06+00:00",
   "analysed": 794,
-  "aiMentions": 31,
-  "aiShare": 0.039,
-  "avgWords": 459,
-  "emptyQualifications": 80,
-  "distinctBoilerplate": 194,
+  "aiMentions": 29,
+  "aiShare": 0.0365,
+  "avgWords": 457,
+  "emptyQualifications": 81,
+  "distinctBoilerplate": 191,
   "topTerms": [
     [
       "automation",
-      122
+      123
     ],
     [
       "AI",
-      43
+      41
     ],
     [
       "artificial intelligence",
