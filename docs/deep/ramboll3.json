@@ -1,26 +1,26 @@
 {
   "company": "Ramboll3",
   "name": "Ramboll",
-  "generatedAt": "2026-12-03T04:46:02+00:00",
-  "analysed": 955,
-  "aiMentions": 55,
-  "aiShare": 0.0576,
-  "avgWords": 888,
-  "emptyQualifications": 611,
-  "distinctBoilerplate": 82,
+  "generatedAt": "2026-12-04T05:49:17+00:00",
+  "analysed": 946,
+  "aiMentions": 43,
+  "aiShare": 0.0455,
+  "avgWords": 884,
+  "emptyQualifications": 617,
+  "distinctBoilerplate": 81,
   "topTerms": [
     [
       "AI",
-      74
+      62
     ],
     [
       "automation",
-      52
+      45
     ]
   ],
   "bulkDay": {
     "date": "2026-10-02",
     "count": 80,
-    "share": 0.0838
+    "share": 0.0846
   }
 }
