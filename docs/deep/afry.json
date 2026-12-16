@@ -1,21 +1,21 @@
 {
   "company": "AFRY",
   "name": "AFRY",
-  "generatedAt": "2026-12-14T22:11:08+00:00",
-  "analysed": 942,
-  "aiMentions": 28,
-  "aiShare": 0.0297,
-  "avgWords": 469,
-  "emptyQualifications": 79,
-  "distinctBoilerplate": 198,
+  "generatedAt": "2026-12-16T00:58:20+00:00",
+  "analysed": 969,
+  "aiMentions": 23,
+  "aiShare": 0.0237,
+  "avgWords": 474,
+  "emptyQualifications": 78,
+  "distinctBoilerplate": 197,
   "topTerms": [
     [
       "automation",
-      134
+      133
     ],
     [
       "AI",
-      38
+      33
     ],
     [
       "LLM",
@@ -37,6 +37,6 @@
   "bulkDay": {
     "date": "2026-12-09",
     "count": 83,
-    "share": 0.0881
+    "share": 0.0857
   }
 }
